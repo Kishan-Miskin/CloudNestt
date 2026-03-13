@@ -20,8 +20,6 @@
 
 <br/>
 
-![CloudNest Preview](https://via.placeholder.com/800x400/0a0a0f/7c6dff?text=CloudNest+%E2%80%94+File+Storage+UI)
-
 </div>
 
 ---
