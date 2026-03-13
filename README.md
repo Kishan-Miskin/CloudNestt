@@ -235,7 +235,7 @@ docker-compose down -v
 ## 📄 License
 
 ```
-MIT License — free to use, modify, and distribute.
+MIT License — free to use, modify.
 ```
 
 ---
